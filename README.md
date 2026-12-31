@@ -30,6 +30,6 @@ Visit [the local counter](http://127.0.0.1:5178). This local edition uses a sepa
 - [Billing interface and server routes](SupermarketBilling/source/app) and [billing logic and tests](SupermarketBilling/source/lib)
 - [Local SQLite adapter and prebuilt application](SupermarketBilling/local)
 - [Framework guide](SupermarketBilling/source/FRAMEWORK.md) for the hosted edition. Production requires trusted sign-in, a database binding and server-side configuration.
-- The original index.html at the root is the earlier stand-alone version. It keeps its own records.
+- The [GitHub Pages guide](https://prashanth16222005.github.io/shop/) links to the live counter. If the earlier version saved an inventory in this browser, open the guide on the original device and use **Save a copy** to export it as JSON. This is a backup and does not transfer into the hosted database. The previous page is preserved in [Git history](https://github.com/Prashanth16222005/shop/blob/ed5f8a1af9a18c3808a70515923e12ff8c2f7856/index.html).
 
 Run the tests from the repository root with `node --test SupermarketBilling/source/lib/shop.test.mjs`.
