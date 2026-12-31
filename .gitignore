@@ -1,0 +1,12 @@
+**/data/
+**/*.sqlite*
+**/*.db
+**/*.db-*
+**/node_modules/
+**/.wrangler/
+**/.env*
+**/.dev.vars*
+**/dist/
+**/.next/
+*.log
+.DS_Store

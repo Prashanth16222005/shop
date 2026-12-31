@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798536503653,
+      "tag": "0000_brief_toxin",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1798544317531,
+      "tag": "0001_cooing_mathemanic",
+      "breakpoints": true
+    }
+  ]
+}
